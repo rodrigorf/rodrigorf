@@ -5,4 +5,14 @@
 ## Some of my Github Stats
 <p align=left> <img src=https://komarev.com/ghpvc/?username=rodrigorf alt=rodrigorf /> </p>
 
-<a href="https://app.daily.dev/rodrigorf"><img src="https://github.com/rodrigorf/rodrigorf/blob/main/devcard.svg" width="280" alt="Rodrigo Reis Ferreira's Dev Card"/></a>
+<!-- General Stats Card -->
+[![GitHub Stats](https://gitcard-studio.creativecode.com.co/api/stats?username=rodrigorf&theme=tokyonight&locale=en)](https://gitcard-studio.creativecode.com.co/)
+
+<!-- Most Used Languages Card -->
+[![Top Languages](https://gitcard-studio.creativecode.com.co/api/languages?username=rodrigorf&theme=tokyonight&locale=en)](https://gitcard-studio.creativecode.com.co/)
+
+<!-- Trophies -->
+[![GitHub Trophies](https://gitcard-studio.creativecode.com.co/api/trophies?username=rodrigorf&theme=tokyonight&locale=en&preview=true)](https://gitcard-studio.creativecode.com.co/?user=rodrigorf&theme=tokyonight)
+
+<!-- Stack -->
+[![Ecosystem Tech Stack](https://gitcard-studio.creativecode.com.co/api/tech-stack?username=rodrigorf&theme=tokyonight&locale=en&preview=true)](https://gitcard-studio.creativecode.com.co/?user=rodrigorf&theme=tokyonight)
