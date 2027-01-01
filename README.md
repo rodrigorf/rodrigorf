@@ -5,7 +5,4 @@
 ## Some of my Github Stats
 <p align=left> <img src=https://komarev.com/ghpvc/?username=rodrigorf alt=rodrigorf /> </p>
 
-[![Github stats](https://github-readme-stats.vercel.app/api?username=rodrigorf&show_icons=true&include_all_commits=true&theme=tokyonight)](https://github.com/rodrigorf/github-readme-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rodrigorf&layout=compact)](https://github.com/rodrigorf/github-readme-stats)
-
 <a href="https://app.daily.dev/rodrigorf"><img src="https://github.com/rodrigorf/rodrigorf/blob/main/devcard.svg" width="280" alt="Rodrigo Reis Ferreira's Dev Card"/></a>
